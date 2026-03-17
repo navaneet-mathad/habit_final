@@ -1,0 +1,8 @@
+{
+  "name": "habitflow",
+  "version": "2.0.0",
+  "description": "Premium habit tracker — all features, no subscription",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
